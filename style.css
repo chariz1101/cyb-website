@@ -1,0 +1,854 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Unbounded', sans-serif;
+}
+
+header {
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: transparent; 
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    padding: 0 30px;
+    box-sizing: border-box;
+    transition: background-color 0.3s ease; 
+}
+
+header.scrolled {
+    background-color: #00000042; 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.242); 
+}
+        
+.logo img {
+    height: 50px;
+}
+        
+nav {
+    display: flex;
+    gap: 50px;
+}
+        
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 12px;        
+}        
+        
+nav a:hover {
+    color: #cccccc; 
+}
+
+/* HOME */
+#HOME {
+    background-image: url(HOME\ BG.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: wrap;
+    background-size: cover;
+    height: 100vh;
+}
+
+#HOME h1 {
+    padding-top: 300px;
+    text-align: center;
+    color: #ffffff;
+    font-size: 60px;
+   text-decoration: #22332f;
+}
+
+#HOME p {
+    padding-top: 20px;
+    padding-bottom: 60px;
+    text-align: center;
+    color: #ffffff;
+}
+
+#HOME a {
+    text-align: center;
+    display: absolute;
+    background-color: white;
+    border: 2px solid #ffffff;
+    color: #22332f;
+    font-size: 30px;
+    padding: 10px 80px;
+    border-radius: 50px;
+    font-weight: bold;
+    margin-left: 570px;
+    text-decoration: none;
+}
+
+/* Welcome to CYB */
+#Welcome {
+    background-color: #22332f;
+    background-position: center;
+    background-attachment: wrap;
+    background-size: cover;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    padding: 40px;
+}
+
+.CYBLOGO {
+    height: 350px;
+    width: 350px;
+}
+
+.logo-container {
+ flex: 0 0 auto;
+ text-align: left;
+ margin-top: 200px;
+ margin-left: 150px;
+ margin-right: 100px;
+}
+
+.text-content {
+ color: #ffffff;
+ width: 700px;
+ margin-top: 50px;
+}
+
+.main-title {
+ font-size: 40px;
+ font-weight: bold;
+ margin-top: 200px;
+ margin-bottom: 15px;
+}
+
+p {
+ margin-bottom: 10px;
+ font-weight: 1;
+}
+
+
+/* Mission and Vision */
+#Mis-Vis {
+    background-color: rgb(255, 255, 255);
+    background-position: center;
+    background-attachment: wrap;
+    background-size: cover;
+    height: 40vh;
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    width: 1300px;
+    margin-left: 80px;
+}
+
+.mission {
+    flex: 1;
+    margin-top: 100px;
+
+    h1 {
+        text-align: center;
+    }
+    p {
+        text-align: center;
+    } 
+
+}
+
+.vision {
+    flex: 1;
+    margin-top: 100px;
+
+    h1{
+        text-align: center;
+    }
+    p{
+        text-align: center;
+    }
+
+}
+
+/* Milestones */
+#Milestones {
+    background-color: #22332f;
+    background-position: center;
+    background-attachment: wrap;
+    background-size: cover;
+    height: 80vh;
+
+    h1{
+        padding-top: 50px;
+        text-align: center;
+        color: #ffffff;
+        font-size: 50px;
+    }
+    p{
+        padding-top: 20px;
+        text-align: center;
+         color: #ffffff;
+    }
+
+    .container {
+        display: flex; 
+        justify-content: space-around;
+        margin-top: 150px;
+    }
+
+    .box {
+        width: 30%; 
+        padding: 150px;
+        border: 1px solid black;
+        text-align: center;
+         background-color: #7a7a7a;
+    }
+}
+
+.carousel-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    max-width: 1200px;
+    box-sizing: border-box;
+    position: relative;
+    margin-left: 150px;
+    margin-top: 100px;
+}
+
+.nav-button {
+    background-color: #f5f3ef;
+    border: 1px solid #dcdad5;
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.nav-button svg {
+    color: #444;
+}
+
+.nav-button:hover {
+    background-color: #e8e6e1;
+}
+
+.card-carousel {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+}
+
+.card-carousel::-webkit-scrollbar {
+    display: none; 
+}
+
+.card {
+    min-width: 350px;
+    background-color: #e8e6e1;
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.card-image {
+    width: 100%;
+    height: 200px;
+    background-color: #d8d6d1;
+    border-radius: 16px 16px 0 0;
+}
+
+.card-content {
+    padding: 24px;
+    background-color: #f5f3ef;
+    border-radius: 0 0 16px 16px;
+    margin-top: -16px;
+    position: relative;
+}
+
+.project-name {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+    margin-bottom: 8px;
+}
+
+.learn-more {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+    background-color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #5a5a5a;
+    font-weight: 500;
+    transition: background-color 0.2s ease;
+}
+
+.learn-more:hover {
+    background-color: #f0f0f0;
+}
+
+.learn-more svg {
+    width: 16px;
+    height: 16px;
+    stroke: #5a5a5a;
+    transition: transform 0.2s ease;
+}
+
+.learn-more:hover svg {
+    transform: translateX(4px);
+}
+
+
+
+/* Projects */
+#Projects {
+    background-color: #ffffff;
+    background-position: center;
+    background-attachment: wrap;
+    background-size: cover;
+    height: 80vh;
+
+    h1{
+        padding-top: 50px;
+        text-align: center;
+        color: #22332f;
+        font-size: 50px;
+    }
+    p{
+        padding-top: 20px;
+        text-align: center;
+         color: #22332f;
+    }
+
+    .container {
+        display: flex; 
+        justify-content: space-around;
+        margin-top: 150px;
+    }
+
+    .box {
+        width: 30%; 
+        padding: 150px;
+        border: 1px solid black;
+        text-align: center;
+         background-color: #7a7a7a;
+    }
+}
+
+.carousel-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    max-width: 1200px;
+    box-sizing: border-box;
+    position: relative;
+    margin-left: 150px;
+    margin-top: 100px;
+}
+
+.nav-button {
+    background-color: #f5f3ef;
+    border: 1px solid #dcdad5;
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.nav-button svg {
+    color: #444;
+}
+
+.nav-button:hover {
+    background-color: #e8e6e1;
+}
+
+.card-carousel {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+}
+
+.card-carousel::-webkit-scrollbar {
+    display: none; 
+}
+
+.card {
+    min-width: 350px;
+    background-color: #e8e6e1;
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.card-image {
+    width: 100%;
+    height: 200px;
+    background-color: #d8d6d1;
+    border-radius: 16px 16px 0 0;
+}
+
+.card-content {
+    padding: 24px;
+    background-color: #f5f3ef;
+    border-radius: 0 0 16px 16px;
+    margin-top: -16px;
+    position: relative;
+}
+
+.project-name {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+    margin-bottom: 8px;
+}
+
+.learn-more {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+    background-color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #5a5a5a;
+    font-weight: 500;
+    transition: background-color 0.2s ease;
+}
+
+.learn-more:hover {
+    background-color: #f0f0f0;
+}
+
+.learn-more svg {
+    width: 16px;
+    height: 16px;
+    stroke: #5a5a5a;
+    transition: transform 0.2s ease;
+}
+
+.learn-more:hover svg {
+    transform: translateX(4px);
+}
+/* Projects */
+
+/* Icons */
+#Icons {
+    background-color: #22332f;
+    background-position: center;
+    background-attachment: wrap;
+    background-size: cover;
+    height: 45vh;
+
+    .services-section {
+        padding-top: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .service-container {
+            display: flex;
+            justify-content: space-around;
+            width: 100%;
+            max-width: 1200px; 
+            color: #ffffff;
+        }
+
+        .service-item {
+            text-align: center;
+            padding: 20px;
+            flex: 1;
+            margin: 0 10px;
+        }
+
+        .service-icon {
+            height: 100px; 
+            width: auto;
+            margin-bottom: 20px;
+        }
+
+        .service-item h3 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin: 0;
+            color: #d1d9d9;
+        }
+
+}
+
+/*FOOTER*/
+.site-footer {
+    background-color: #ffffff; 
+    color: #22332f;           
+    padding: 40px 0 20px 0;
+    clear: both;
+}
+
+.footer-container {
+    height: auto;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap; 
+    gap: 20px;
+    padding-bottom: 30px;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 250px;
+    margin-left: 200px;
+}
+
+.footer-about {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex: 2;
+}
+
+.footer-logo {
+    height: 70px;
+    width: 70px;
+    filter: drop-shadow(1px 1px 30px #22332f);
+}
+
+.footer-info h2 {
+    width: 500px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #22332f;
+}
+
+.footer-info p {
+    font-size: 16px;
+    color: #22332f;
+}
+
+/* Links Section */
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: inherit;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s;
+    margin-left: 130px;
+}
+
+.footer-links a:hover {
+    color: #ffffff;
+}
+
+/* Social Media Section */
+.footer-social p {
+    margin: 0 0 10px 0;
+    font-size: 1rem;
+    margin-top: 80px;
+    margin-left: 15px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 12px;
+}
+
+.social-icons a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 36px;
+    height: 36px;
+    background-color: #c8d1cf;
+    color: #2c3e3a;
+    border-radius: 50%;
+    text-decoration: none;
+    transition: transform 0.3s;
+}
+
+.social-icons a:hover {
+    transform: scale(1.1);
+}
+
+/* Bottom Section (Copyright) */
+.footer-bottom {
+    text-align: center;
+    padding-top: 10px;
+    margin-top: 20px;
+}
+
+.footer-bottom p {
+    margin: 0;
+    font-size: 0.85rem;
+}
+/*FOOTER*/
+
+@media (max-width: 426px) {
+    /* Header */
+    header {
+        padding: 0 20px;
+    }
+
+    nav {
+        display: none;
+    }
+
+    /* Home Section */
+    #HOME h1 {
+        font-size: 36px;
+        padding-top: 150px;
+    }
+
+    #HOME p {
+        font-size: 16px;
+        padding-top: 10px;
+        padding-bottom: 40px;
+    }
+
+    #HOME a {
+        font-size: 20px;
+        padding: 10px 40px;
+        margin: 0 auto;
+        display: block;
+        width: fit-content;
+    }
+
+    /* Welcome Section */
+    #Welcome {
+        flex-direction: column;
+        height: auto;
+        padding: 30px 20px;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .logo-container {
+        margin: 0 auto;
+    }
+    
+    .CYBLOGO {
+        height: 180px;
+        width: 180px;
+    }
+
+    .text-content {
+        width: 100%;
+        margin-top: 0;
+        padding-bottom: 20px;
+    }
+    
+    .main-title {
+        font-size: 28px;
+        margin-top: 0;
+    }
+
+    /* Mission and Vision */
+    #Mis-Vis {
+        flex-direction: column;
+        width: 100%;
+        height: auto;
+        margin: 0 auto;
+        padding: 40px 20px;
+        gap: 30px;
+    }
+    
+    .mission, .vision {
+        margin-top: 0;
+    }
+
+    .mission h1, .vision h1 {
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+    
+    .mission p, .vision p {
+        font-size: 14px;
+        text-align: left;
+    }
+
+    /* Milestones and Projects */
+    #Milestones, #Projects {
+        height: auto;
+        padding: 40px 0;
+    }
+
+    #Milestones h1, #Projects h1 {
+        font-size: 32px;
+        padding-top: 0;
+    }
+
+    #Milestones p, #Projects p {
+        font-size: 14px;
+        padding: 10px 20px;
+    }
+    
+    .carousel-container {
+    width: 100%;
+    margin-left: 0;
+    padding: 0 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px; /* Reduced gap for smaller screens */
+    margin-top: 40px;
+  }
+  
+  /* Make the card-carousel responsive for scrolling */
+  .card-carousel {
+    display: flex;
+    overflow-x: scroll; /* Enable horizontal scrolling */
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    gap: 20px;
+    padding-bottom: 20px; /* Add some space at the bottom for the scrollbar */
+    width: calc(100% - 20px); /* Adjust width to fit within padding and prevent horizontal shift */
+    margin: 0 auto;
+  }
+  
+  .card {
+    min-width: 70%; /* Adjust card width to show one and a half cards */
+    flex-shrink: 0; /* Prevents cards from shrinking */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+
+  /* Make the navigation buttons visible and functional on mobile */
+  .nav-button {
+    display: flex;
+    width: 36px;
+    height: 36px;
+    background-color: #f5f3ef;
+    border: none; /* Remove the border for a cleaner look */
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease-in-out;
+  }
+
+  .nav-button:active {
+    transform: scale(0.95);
+  }
+  
+  .nav-button svg {
+    color: #444;
+    width: 20px;
+    height: 20px;
+  }
+    
+    /* Icons Section */
+    #Icons {
+        height: auto;
+        padding: 40px 20px;
+    }
+
+    .services-section {
+        padding-top: 20px;
+    }
+
+    .service-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .service-item img {
+        height: 80px;
+    }
+    
+    .service-item h3 {
+        font-size: 1rem;
+    }
+
+    /* Footer */
+    .site-footer {
+        padding: 30px 0 15px 0;
+    }
+    
+    .footer-top {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding-bottom: 20px;
+    }
+
+    .footer-section {
+        min-width: 100%;
+        margin-left: 0;
+        text-align: center;
+    }
+    
+    .footer-about {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .footer-info h2 {
+        width: 100%;
+        font-size: 1.2rem;
+    }
+
+    .footer-links ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding-left: 0;
+    }
+
+    .footer-links li {
+        margin: 5px 0;
+    }
+
+    .footer-links a {
+        font-size: 0.9rem;
+        margin-left: 0;
+    }
+
+    .footer-social {
+        margin-top: 20px;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+    
+    .footer-bottom {
+        text-align: center;
+        padding-top: 15px;
+    }
+}
